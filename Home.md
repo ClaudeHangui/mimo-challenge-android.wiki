@@ -30,7 +30,7 @@ We worked under the assumption that the app needed to be shipped as soon as poss
 
 * We identified 3 use-cases performed by the user: Get lessons, Solve/Complete a lesson, Restart the challenge. Irrespective of the operation, we have at most 2 outcomes: success and/or failure
 
-* The only remote operation we are required to perform is to fetch the lessons. So assuming the user has fetched the lessons, we work under the assumption that he can complete the challenge without the need to be connected to the internet. To perform this, we use an offline-first approach with Room serving as our local storage
+* The only remote operation we are required to perform is to fetch the lessons. So assuming the user has fetched the lessons, we work under the assumption that he can complete the challenge without the need to be connected to the internet. To perform this, we use an offline-first approach with Room serving as our local storage. When the user is offline however, we often prompt him to activate his internet access to have an up to date version of the lessons
 
 * To have the display as described by the project requirement, we needed to parse the data provided; this was also necessary to limit the view's responsability 
 
